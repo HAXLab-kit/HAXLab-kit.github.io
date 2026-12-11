@@ -259,7 +259,10 @@
             'Multimedia Advanced Topics': '멀티미디어특론',
             'Extended Reality Advanced Topics': '확장현실특론',
 
-            'Kit Engineering Fair 2025 - Participation Award': 'Kit Engineering Fair 2025 - 참가상',
+            'Kit Engineering Fair 2025 - Honorable Mention': 'Kit Engineering Fair 2025 - 장려상',
+            'Honorable Mention - 2026 G-Bridge Challenge Startup Idea Competition': '장려상 - 2026 창업중심대학 G-Bridge 챌린지 창업 아이디어 경진대회',
+            'Jeonghyeon Kim (Team: JK)': '김정현(팀 제이케이)',
+            '2026 G-Bridge Challenge Honorable Mention placard': '2026 G-Bridge 챌린지 장려상 상패',
             'Donghee Lee, Seunghyeon Han, Taejin Bae, Eunyoung Kim · Kumoh National Institute of Technology': '이동희, 한승현, 배태진, 김은영 · 국립금오공과대학교',
             'GameAlfy Contest - Korea Game Society Award': 'GameAlfy Contest - 한국게임학회상',
             'Yoongi Nam (Team: DaSo) · Korea Game Society': '남윤기(팀 DaSo) · 한국게임학회',
