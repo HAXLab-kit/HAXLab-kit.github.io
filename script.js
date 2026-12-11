@@ -302,7 +302,8 @@ const personData = {
         tags: ['AI Spatial Intelligence', 'Digital Twin', 'XR Interaction'],
         links: {
             github: 'https://github.com/JeongHyeon2',
-            scholar: 'https://scholar.google.co.kr/citations?user=k_uM_U0AAAAJ&hl=ko'
+            scholar: 'https://scholar.google.co.kr/citations?user=k_uM_U0AAAAJ&hl=ko',
+            website: 'https://jeonghyeon2.github.io/'
         },
         bio: 'I am Jeonghyeon (김정현), a student in the Department of Computer Software Engineering at Kumoh National Institute of Technology. My current research interests are AI spatial intelligence, digital twins, and XR interaction.',
         education: [
@@ -435,7 +436,11 @@ function showPersonDetail(personId) {
             ${p.phone ? `<p class="pd-email"><i class="fas fa-phone"></i> ${p.phone}</p>` : ''}
             ${p.office ? `<p class="pd-email"><i class="fas fa-map-marker-alt"></i> ${p.office}</p>` : ''}
             <div class="pd-tags">${p.tags.map(t => `<span>${t}</span>`).join('')}</div>
-            ${p.links ? `<div class="pd-links">${p.links.github ? `<a href="${p.links.github}" target="_blank"><i class="fab fa-github"></i> GitHub</a>` : ''}${p.links.scholar ? `<a href="${p.links.scholar}" target="_blank"><i class="fas fa-graduation-cap"></i> Google Scholar</a>` : ''}</div>` : ''}
+            ${p.links ? `<div class="pd-links">
+                ${p.links.github ? `<a href="${p.links.github}" target="_blank"><i class="fab fa-github"></i> GitHub</a>` : ''}
+                ${p.links.scholar ? `<a href="${p.links.scholar}" target="_blank"><i class="fas fa-graduation-cap"></i> Google Scholar</a>` : ''}
+                ${p.links.website ? `<a href="${p.links.website}" target="_blank" rel="noopener"><i class="fas fa-globe" aria-hidden="true"></i> Website</a>` : ''}
+            </div>` : ''}
         </div>
     </div>`;
 
