@@ -312,15 +312,35 @@ const personData = {
         ],
         research: ['AI 공간지능 디지털트윈, 3DGS, XR상호작용'],
         publications: [
-            {title: '김정현, 이제민, 강형준, 이동희, 류훈, 김영원. "XR 스마트글래스를 이용한 3D Gaussian Splatting 기반 디지털 트윈의 재관측을 통한 모델 정밀화 파이프라인"', venue: '디지털콘텐츠학회논문지, 27(6), 1477-1486, 2026 (KCI)'},
+            {title: '이주영, 강형준, 김정현, 이동희, 이제민, 최동수, 김영원. "공정별 수행 기록과 연습배정을 연계한 가상현실 훈련 시스템(BrewQuest VR)의 설계 및 평가"', venue: '멀티미디어학회논문지, 2026 (KCI, 게재 승인)'},
+            {title: 'Hyeongjun Kang, Jeonghyeon Kim, Jemin Lee, Donghee Lee, Seungwoo Woo, Jungsik Koo, Sunyoung Son, Byungwoo Cho, Jung-Hoon Ahn, Giwon Ku, and Youngwon Kim. "Phonaze: Gaze-Hover with Torso-Supported Phone Confirmation for Ergonomic Interaction in Supine Mixed Reality"', venue: 'IEEE ISMAR 2026, pp. 251-260 (CS분야 우수 국제학술대회, Italy)', url: 'https://doi.org/10.1109/ISMAR70079.2026.00039'},
+            {title: '김정현, 이제민, 강형준, 이동희, 이주영, 김지형, 류훈, 최동수, 김영원. "패스스루 혼합현실에서 가려진 실객체의 외형과 위치 정보를 유지하는 객체 단위 3D Gaussian Splatting 전환 파이프라인"', venue: '멀티미디어학회논문지, 29(10), 1931-1941, 2026 (KCI)'},
+            {title: '이제민, 김정현, 강형준, 이동희, 이주영, 김지형, 류훈, 최동수, 김영원. "3D Gaussian Splatting 장면의 지지면 기하 편집을 통한 경사 지형 생성"', venue: '디지털콘텐츠학회논문지, 27(10), 3023-3035, 2026 (KCI)', url: 'http://journal.dcs.or.kr/_PR/view/index.php?aidx=51474&amp;bidx=4593'},
+            {title: '강형준, 이동희, 이주영, 김정현, 이제민, 김지형, 류훈, 최동수, 김영원. "크로스플랫폼 원격협업에서의 공간 주석 고정 방식 비교: 구현 및 측정 절차를 중심으로"', venue: '멀티미디어학회논문지, 29(10), 1702-1712, 2026 (KCI)'},
+            {title: '이동희, 강형준, 이주영, 김정현, 이제민, 김지형, 류훈, 최동수, 김영원. "스마트글래스 기반 보행환경 인식을 위한 경량 Semantic Segmentation 모델의 온디바이스 성능 분석"', venue: '멀티미디어학회논문지, 29(10), 1713-1725, 2026 (KCI)'},
+            {title: '김정현, 이제민, 강형준, 이동희, 이주영, 김지형, 류훈, 최동수, 김영원. "상용 스마트글래스-스마트폰 연동형 단안 RGB 기반 근접 위험 인지 시스템"', venue: '디지털콘텐츠학회논문지, 27(9), 2453-2462, 2026 (KCI)', url: 'https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12997621'},
+            {title: '강형준, 김정현, 이동희, 이제민, 이주영, 김영원. "LiDAR-GS: iPhone LiDAR 깊이 기반 COLMAP-free 3D Gaussian Splatting 파이프라인"', venue: '한국디지털콘텐츠학회 하계종합학술대회 및 대학생논문경진대회, 2026'},
+            {title: '이동희, 강형준, 김정현, 이제민, 이주영, 김영원. "XR 협업 환경을 위한 PC-XR 연동 공간 포인팅 및 디바이스 관리 시스템 설계"', venue: '한국디지털콘텐츠학회 하계종합학술대회 및 대학생논문경진대회, 2026'},
+            {title: '이주영, 강형준, 김정현, 이동희, 이제민, 김영원. "RFR, 햅틱 피드백 및 사용자 행동 분석을 결합한 통합형 VR 주행 시뮬레이터 구조 제안"', venue: '한국디지털콘텐츠학회 하계종합학술대회 및 대학생논문경진대회, 2026'},
+            {title: '김정현, 이제민, 강형준, 이동희, 류훈, 김영원. "XR 스마트글래스를 이용한 3D Gaussian Splatting 기반 디지털 트윈의 재관측을 통한 모델 정밀화 파이프라인"', venue: '디지털콘텐츠학회논문지, 27(6), 1477-1486, 2026 (KCI)', url: 'https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003347532'},
             {title: 'Jeonghyeon Kim, Jemin Lee, Hyeongjun Kang, Taewan Kim, Jungsik Koo, Jiyong Park, Byungwoo Cho, Yun Young Hwa, Bumki Kim, Daeun Kim, and Youngwon Kim. "Multi-User VR Assembly and Manufacture Design: Multimodal Object Modeling and High-Fidelity Gesture Interaction with WebGL Integration"', venue: 'Demonstration at ACM VRST 2025 (Canada)'},
             {title: 'Jemin Lee*, Jeonghyeon Kim*, Hyeongjun Kang, Hoon Ryu and Youngwon Kim. "Trade-offs in Virtual Grasping: The Interplay of Interaction Fidelity and Object Affordance"', venue: 'ACM VRST 2025 (CS분야 우수 국제학술대회, Canada)'},
             {title: 'Jeonghyeon Kim, Jemin Lee and Youngwon Kim. "What Makes Object Referencing Clear? Multimodal Strategies for Shared Understanding in XR Collaboration"', venue: 'IEEE ISMAR 2025 (CS분야 우수 국제학술대회, South Korea)'},
             {title: 'Jeonghyeon Kim, Jemin Lee, Jung-Hoon Ahn, and Youngwon Kim. "ITap: Index Finger Tap Interaction by Gaze and Tabletop Integration."', venue: 'Sensors 25.9 (2025): 2833'},
             {title: 'Jemin Lee, Jeonghyeon Kim, and Youngwon Kim. "A Head-Driven Algorithm for Estimating Upper and Lower Body Motion in Virtual Reality Environments."', venue: 'IEEE Access vol. 13, pp. 76627-76637, 2025'},
-            {title: 'Jeonghyeon Kim, Jung-Hoon Ahn, and Youngwon Kim. "Immersive Interaction for Inclusive Virtual Reality Navigation: Enhancing Accessibility for Socially Underprivileged Users."', venue: 'Electronics 14.5 (2025): 1046'}
+            {title: 'Jeonghyeon Kim, Jung-Hoon Ahn, and Youngwon Kim. "Immersive Interaction for Inclusive Virtual Reality Navigation: Enhancing Accessibility for Socially Underprivileged Users."', venue: 'Electronics 14.5 (2025): 1046'},
+            {title: '김정현, 이제민, 김영원. "Speech와 Gaze를 결합한 제조 환경에서의 멀티모달 인터랙션"', venue: '한국디지털콘텐츠학회 추계종합학술대회 대학생논문경진대회, 2024'}
         ],
-        awards: ['대학원 대통령과학장학금 (26.7.)', '국회의원 표창 (25.8.)', 'AI 캡스톤디자인 경진대회 우수상 (24.12.)', '한국디지털콘텐츠학회 대학생논문경진대회 (24.11.)'],
+        awards: [
+            '2026.12.10 | 창업중심대학 G-Bridge 챌린지 창업 아이디어 경진대회 장려상 (팀 제이케이)',
+            '2026.12.04 | 제1회 대경권 캠퍼스 IR 챔피언십 특별상 (팀 제이케이)',
+            '2026.09.15 | 대구·경북 스타트업 페스티벌 DGU-IR Contest 최우수상 (팀 HAXIS)',
+            '2026.07 | 대학원 대통령과학장학금',
+            '2026.07.03 | 한국디지털콘텐츠학회 대학생논문경진대회 동상 3건 (공동저자)',
+            '2025.08.22 | 강명구 국회의원 표창',
+            '2024.12.21 | 영남대학교 AI 캡스톤디자인 경진대회 장려상 (팀 링크링)',
+            '2024.11.08 | 한국디지털콘텐츠학회 대학생논문경진대회 동상'
+        ],
         skills: {
             gpa: '4.31 / 4.5 (Summa Cum Laude)',
             languages: 'Korean (Native), English',
@@ -426,7 +446,13 @@ function showPersonDetail(personId) {
 
     if (p.research) html += `<div class="pd-section"><h3><i class="fas fa-flask"></i> Research Interests</h3><ul>${p.research.map(r => `<li>${r}</li>`).join('')}</ul></div>`;
 
-    if (p.publications && p.publications.length) html += `<div class="pd-section"><h3><i class="fas fa-file-alt"></i> Publications</h3>${p.publications.map(pub => `<div class="pd-pub-item"><strong>${pub.title}</strong><br><span class="pub-venue">${pub.venue}</span></div>`).join('')}</div>`;
+    if (p.publications && p.publications.length) {
+        const entries = p.publications.map(pub => {
+            const link = pub.url ? `<a class="pub-link" href="${pub.url}" target="_blank" rel="noopener">Paper</a>` : '';
+            return `<div class="pd-pub-item"><strong>${pub.title}</strong><br><span class="pub-venue">${pub.venue}</span>${link}</div>`;
+        });
+        html += `<div class="pd-section"><h3><i class="fas fa-file-alt"></i> Publications</h3>${entries.join('')}</div>`;
+    }
 
     if (p.awards && p.awards.length) html += `<div class="pd-section"><h3><i class="fas fa-trophy"></i> Awards & Honors</h3><ul>${p.awards.map(a => `<li>${a}</li>`).join('')}</ul></div>`;
 
@@ -975,7 +1001,7 @@ document.addEventListener('DOMContentLoaded', () => {
     markImportantNews();
     populateHighlights(5);
     applyImportantNewsEmphasis();
-    const selectors = '.highlight-card,.rp-card,.news-row,.person-card,.director-card,.research-block,.project-card,.pub-table tr,.awards-table tr,.contact-item,.gallery-item,.course-card';
+    const selectors = '.highlight-card,.rp-card,.news-row,.person-card,.director-card,.research-block,.project-card,.pub-table tr,.awards-table tr,.contact-item,.gallery-item';
     document.querySelectorAll(selectors).forEach((el, i) => {
         el.classList.add('fade-in');
         const isProfileCard = el.matches('.director-card.clickable,.person-card.clickable');

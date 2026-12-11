@@ -278,12 +278,13 @@ h1,h2,h3,h4{font-weight:600;letter-spacing:-0.01em;color:var(--ink)}
 .pub-link i{margin-right:3px;font-size:.68rem}
 
 /* ===== Courses ===== */
-.courses-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-bottom:20px;border-top:1px solid var(--line);border-left:1px solid var(--line)}
-.course-card{background:var(--paper);border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:32px 24px;text-align:left;transition:background .2s;min-height:140px;display:flex;flex-direction:column;justify-content:flex-end}
-.course-card:hover{background:var(--paper-alt)}
-.course-card i{font-size:1rem;color:var(--accent);margin-bottom:auto;align-self:flex-start}
-.course-card h4{font-family:'Montserrat',sans-serif;font-size:1.2rem;font-weight:400;margin-bottom:4px;letter-spacing:-0.01em;line-height:1.2}
-.course-card p{font-size:.78rem;color:var(--ink-mute);letter-spacing:.02em}
+.course-semesters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.course-semester-title{font-size:1rem;font-weight:600;margin:0 0 10px}
+.course-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.course-list li{padding:12px 0;border-bottom:1px solid var(--line);font-size:.95rem;line-height:1.5;overflow-wrap:anywhere}
+@media(max-width:640px){
+  .course-semesters{grid-template-columns:1fr;gap:28px}
+}
 
 /* ===== Awards ===== */
 .awards-with-photos{display:flex;flex-direction:column;gap:28px;max-width:1020px;margin:0 auto}
@@ -397,7 +398,6 @@ h1,h2,h3,h4{font-weight:600;letter-spacing:-0.01em;color:var(--ink)}
 /* ===== Responsive ===== */
 @media(max-width:1000px){
   .people-grid{grid-template-columns:repeat(3,1fr)}
-  .courses-grid{grid-template-columns:repeat(3,1fr)}
   .gallery-grid{grid-template-columns:repeat(3,1fr)}
   .contact-grid{grid-template-columns:repeat(2,1fr)}
   .rp-grid{grid-template-columns:1fr}
@@ -421,7 +421,6 @@ h1,h2,h3,h4{font-weight:600;letter-spacing:-0.01em;color:var(--ink)}
   .news-row > .news-tag{grid-area:tag;justify-self:start;font-size:.66rem}
   .news-row > span:last-child:not(.news-date):not(.news-tag){grid-area:content;font-size:.9rem;grid-column:1 / -1}
   .news-row > .news-content{grid-area:content;font-size:.9rem;grid-column:1 / -1}
-  .courses-grid{grid-template-columns:repeat(2,1fr)}
   .gallery-grid{grid-template-columns:repeat(2,1fr)}
   .gallery-carousel-control{width:32px;height:32px;opacity:.88}
   .pub-tabs{gap:0;overflow-x:auto;flex-wrap:nowrap;-webkit-overflow-scrolling:touch;margin-bottom:30px}
@@ -438,7 +437,6 @@ h1,h2,h3,h4{font-weight:600;letter-spacing:-0.01em;color:var(--ink)}
   .director-photo{width:calc(50% - 7px)}
   .person-card{padding:10px}
   .person-card h4{font-size:.78rem}
-  .courses-grid{grid-template-columns:1fr}
   .gallery-grid{grid-template-columns:1fr 1fr}
   .section-title{font-size:1.8rem}
 }
