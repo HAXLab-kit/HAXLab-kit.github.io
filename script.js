@@ -299,18 +299,18 @@ const personData = {
         dept: 'Department of Computer Software Engineering',
         affil: 'Kumoh National Institute of Technology',
         email: 'dnrgusrla1@kumoh.ac.kr',
-        tags: ['AI Spatial Intelligence & Digital Twin', '3DGS', 'XR Interaction'],
+        tags: ['AI Spatial Intelligence', '디지털트윈', 'XR Interaction'],
         links: {
             github: 'https://github.com/JeongHyeon2',
             scholar: 'https://scholar.google.co.kr/citations?user=k_uM_U0AAAAJ&hl=ko'
         },
-        bio: 'I am Jeonghyeon (김정현), a student in the Department of Computer Software Engineering at Kumoh National Institute of Technology. My current research interests are AI spatial intelligence and digital twins, 3DGS, and XR interaction.',
+        bio: 'I am Jeonghyeon (김정현), a student in the Department of Computer Software Engineering at Kumoh National Institute of Technology. My current research interests are AI spatial intelligence, digital twins, and XR interaction.',
         education: [
             '2026.09 - Present | Kumoh National Institute of Technology - Integrated M.S./Ph.D. Program in Software Engineering',
             '2025.09 - 2026.08 | Kumoh National Institute of Technology - M.S. Program in Software Engineering (Integrated B.S./M.S. Program)',
             '2020.03 - 2025.08 | Kumoh National Institute of Technology - B.S. in Computer Software Engineering'
         ],
-        research: ['AI 공간지능 디지털트윈, 3DGS, XR상호작용'],
+        research: ['AI Spatial Intelligence', '디지털트윈', 'XR Interaction'],
         publications: [
             {title: '이주영, 강형준, 김정현, 이동희, 이제민, 최동수, 김영원. "공정별 수행 기록과 연습배정을 연계한 가상현실 훈련 시스템(BrewQuest VR)의 설계 및 평가"', venue: '멀티미디어학회논문지, 2026 (KCI, 게재 승인)'},
             {title: 'Hyeongjun Kang, Jeonghyeon Kim, Jemin Lee, Donghee Lee, Seungwoo Woo, Jungsik Koo, Sunyoung Son, Byungwoo Cho, Jung-Hoon Ahn, Giwon Ku, and Youngwon Kim. "Phonaze: Gaze-Hover with Torso-Supported Phone Confirmation for Ergonomic Interaction in Supine Mixed Reality"', venue: 'IEEE ISMAR 2026, pp. 251-260 (CS분야 우수 국제학술대회, Italy)', url: 'https://doi.org/10.1109/ISMAR70079.2026.00039'},
