@@ -248,8 +248,7 @@
 
             'Undergraduate': '학부',
             'Graduate': '대학원',
-            'Semester 1': '1학기',
-            'Semester 2': '2학기',
+            'Semester Unconfirmed': '학기 미확인',
             'Multimedia': '멀티미디어',
             'Computer Graphics': '컴퓨터그래픽스',
             'Windows Programming': '윈도우즈프로그래밍',

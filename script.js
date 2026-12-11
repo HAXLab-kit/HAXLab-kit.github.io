@@ -422,11 +422,12 @@ function showPersonDetail(personId) {
     const p = personData[personId];
     if (!p) return;
 
+    const emphasizeName = personId === 'kim_jeonghyeon';
     let html = `
     <div class="pd-header">
         <div class="pd-photo"><img src="${p.photo}" alt="${p.name}"></div>
         <div class="pd-info">
-            <h2>${p.name} <span class="name-kr">${p.nameKr}</span></h2>
+            <h2${emphasizeName ? ' class="pd-name-emphasized"' : ''}>${p.name} <span class="name-kr">${p.nameKr}</span></h2>
             <p class="pd-role">${p.role}</p>
             ${p.dept ? `<p class="pd-affil">${p.dept}</p>` : ''}
             <p class="pd-affil">${p.affil}</p>
@@ -449,7 +450,10 @@ function showPersonDetail(personId) {
     if (p.publications && p.publications.length) {
         const entries = p.publications.map(pub => {
             const link = pub.url ? `<a class="pub-link" href="${pub.url}" target="_blank" rel="noopener">Paper</a>` : '';
-            return `<div class="pd-pub-item"><strong>${pub.title}</strong><br><span class="pub-venue">${pub.venue}</span>${link}</div>`;
+            const authorsEnd = emphasizeName ? pub.title.indexOf('. "') : -1;
+            const citation = authorsEnd === -1 ? pub.title :
+                pub.title.slice(0, authorsEnd).replace(/Jeonghyeon Kim|김정현/g, '<b class="pd-author-self">$&</b>') + pub.title.slice(authorsEnd);
+            return `<div class="pd-pub-item"><strong>${citation}</strong><br><span class="pub-venue">${pub.venue}</span>${link}</div>`;
         });
         html += `<div class="pd-section"><h3><i class="fas fa-file-alt"></i> Publications</h3>${entries.join('')}</div>`;
     }
