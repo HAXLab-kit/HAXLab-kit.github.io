@@ -299,6 +299,8 @@
             '26.11. IAMSEC 2026 in Daejeon photo carousel': '26.11. 대전 IAMSEC 2026 사진 모음',
             '26.11. SCEWC 2026 in Barcelona': '26.11. 바르셀로나 SCEWC 2026 참가',
             '26.11. SCEWC 2026 in Barcelona photo carousel': '26.11. 바르셀로나 SCEWC 2026 사진 모음',
+            '26.12.10. G-Bridge Challenge': '26.12.10. G-Bridge 챌린지',
+            '26.12.10. G-Bridge Challenge photo carousel': '26.12.10. G-Bridge 챌린지 사진 모음',
             'Previous photo': '이전 사진',
             'Next photo': '다음 사진',
             'Choose photo': '사진 선택',
