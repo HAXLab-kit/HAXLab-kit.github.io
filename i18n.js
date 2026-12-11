@@ -248,7 +248,6 @@
 
             'Undergraduate': '학부',
             'Graduate': '대학원',
-            'Semester Unconfirmed': '학기 미확인',
             'Multimedia': '멀티미디어',
             'Computer Graphics': '컴퓨터그래픽스',
             'Windows Programming': '윈도우즈프로그래밍',
@@ -259,6 +258,7 @@
             'Capstone Design 2': '캡스톤디자인2',
             'Multimedia Advanced Topics': '멀티미디어특론',
             'Extended Reality Advanced Topics': '확장현실특론',
+            'Mobile Computing': '모바일컴퓨팅',
 
             'Kit Engineering Fair 2025 - Honorable Mention': 'Kit Engineering Fair 2025 - 장려상',
             'Honorable Mention - 2026 G-Bridge Challenge Startup Idea Competition': '장려상 - 2026 창업중심대학 G-Bridge 챌린지 창업 아이디어 경진대회',
