@@ -5,12 +5,16 @@ const navbar = document.getElementById('navbar');
 const navLinks = document.querySelectorAll('[data-section]');
 const homeParts = document.querySelectorAll('.hero-section, .home-part');
 const pageSections = document.querySelectorAll('.page-section');
+const courseShowcase = document.getElementById('course-metaverse-2026-2');
+let activeCourseVideo;
 
 // Mobile menu toggle
 navToggle.addEventListener('click', () => navMenu.classList.toggle('open'));
 
 // Hash-based routing - enables browser back/forward
 function showSection(id, pushState) {
+    if (id !== courseShowcase?.id) stopCourseVideo();
+
     if (id === 'home') {
         homeParts.forEach(s => s.style.display = '');
         pageSections.forEach(s => s.style.display = 'none');
@@ -23,7 +27,8 @@ function showSection(id, pushState) {
 
     document.querySelectorAll('.nav-link').forEach(l => {
         const sec = l.dataset.section;
-        l.classList.toggle('active', sec === id || (id === 'person-detail' && sec === 'people'));
+        const parentSection = id === 'person-detail' ? 'people' : id === courseShowcase?.id ? 'courses' : '';
+        l.classList.toggle('active', sec === id || sec === parentSection);
     });
 
     navMenu.classList.remove('open');
@@ -65,6 +70,34 @@ navLinks.forEach(link => {
         e.preventDefault();
         showSection(link.dataset.section);
     });
+});
+
+function stopCourseVideo() {
+    if (!activeCourseVideo) return;
+    activeCourseVideo.frame.remove();
+    activeCourseVideo.preview.hidden = false;
+    activeCourseVideo = null;
+}
+
+courseShowcase?.addEventListener('click', event => {
+    const preview = event.target.closest('.course-video-preview');
+    if (!preview || window.location.protocol === 'file:' || event.defaultPrevented ||
+        event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    const id = new URL(preview.href).searchParams.get('v');
+    if (!/^[a-zA-Z0-9_-]{11}$/.test(id)) return;
+
+    event.preventDefault();
+    stopCourseVideo();
+    const frame = document.createElement('iframe');
+    frame.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;
+    frame.title = document.getElementById(preview.getAttribute('aria-labelledby')).textContent;
+    frame.allow = 'autoplay; encrypted-media; picture-in-picture';
+    frame.allowFullscreen = true;
+    frame.referrerPolicy = 'strict-origin-when-cross-origin';
+    preview.hidden = true;
+    preview.after(frame);
+    activeCourseVideo = { frame, preview };
+    frame.focus();
 });
 
 // Load correct section on page load from URL hash
