@@ -5,7 +5,7 @@ const navbar = document.getElementById('navbar');
 const navLinks = document.querySelectorAll('[data-section]');
 const homeParts = document.querySelectorAll('.hero-section, .home-part');
 const pageSections = document.querySelectorAll('.page-section');
-const courseShowcase = document.getElementById('course-metaverse-2026-2');
+const courses = document.getElementById('courses');
 const courseVideoDialog = document.getElementById('course-video-dialog');
 const courseVideoPlayer = courseVideoDialog?.querySelector('.course-video-player');
 const courseVideoTitle = document.getElementById('course-video-title');
@@ -16,8 +16,9 @@ navToggle.addEventListener('click', () => navMenu.classList.toggle('open'));
 // Hash-based routing - enables browser back/forward
 function showSection(id, pushState) {
     if (courseVideoDialog?.open) courseVideoDialog.close();
-    const showProjects = id === courseShowcase?.id;
-    const pageId = showProjects ? 'courses' : id;
+    const target = document.getElementById(id);
+    const courseShowcase = target?.classList.contains('course-showcase') && courses?.contains(target) ? target : null;
+    const pageId = courseShowcase ? 'courses' : id;
 
     if (id === 'home') {
         homeParts.forEach(s => s.style.display = '');
@@ -25,8 +26,8 @@ function showSection(id, pushState) {
     } else {
         homeParts.forEach(s => s.style.display = 'none');
         pageSections.forEach(s => s.style.display = 'none');
-        const target = document.getElementById(pageId);
-        if (target) target.style.display = '';
+        const page = courseShowcase ? courses : target;
+        if (page) page.style.display = '';
     }
 
     document.querySelectorAll('.nav-link').forEach(l => {
@@ -35,7 +36,7 @@ function showSection(id, pushState) {
     });
 
     navMenu.classList.remove('open');
-    if (showProjects) {
+    if (courseShowcase) {
         courseShowcase.focus({ preventScroll: true });
         courseShowcase.scrollIntoView();
     } else {
@@ -91,7 +92,7 @@ courseVideoDialog?.addEventListener('click', event => {
         event.clientY < box.top || event.clientY > box.bottom) courseVideoDialog.close();
 });
 
-courseShowcase?.addEventListener('click', event => {
+courses?.addEventListener('click', event => {
     const link = event.target.closest('.course-video-preview, .course-video-launch');
     if (!link || !courseVideoDialog?.showModal || window.location.protocol === 'file:' || event.defaultPrevented ||
         event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
