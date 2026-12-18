@@ -295,7 +295,7 @@ h1,h2,h3,h4{font-weight:600;letter-spacing:-0.01em;color:var(--ink)}
 .course-project-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:26px 20px}
 .course-project{min-width:0;border:1px solid var(--line);border-radius:6px;background:var(--paper,#fff);overflow:hidden}
 .course-video{position:relative;aspect-ratio:16/9;background:#171717}
-.course-video-preview,.course-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.course-video-preview{position:absolute;inset:0;width:100%;height:100%}
 .course-video-preview img{display:block;width:100%;height:100%;object-fit:cover}
 .course-video-preview:focus-visible{outline:3px solid white;outline-offset:-5px}
 .course-video-play{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:52px;height:38px;border-radius:6px;background:#171717;color:#fff}
@@ -308,6 +308,16 @@ h1,h2,h3,h4{font-weight:600;letter-spacing:-0.01em;color:var(--ink)}
 .course-video-launch-icon{display:grid;place-items:center;width:40px;height:40px;flex:0 0 40px;color:var(--ink-soft);font-size:.8rem}
 .course-video-launch:hover h4,.course-video-launch:hover .course-video-launch-icon,.course-video-launch:focus-visible .course-video-launch-icon{color:var(--accent)}
 .course-video-launch:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+html:has(.course-video-dialog[open]){overflow:hidden}
+.course-video-dialog{width:min(1120px,calc(100% - 24px),max(240px,calc(177.78dvh - 160px)));max-height:calc(100dvh - 24px);margin:auto;padding:0;border:0;border-radius:8px;background:#fff;color:var(--ink);overflow:auto}
+.course-video-dialog::backdrop{background:rgba(12,18,27,.78)}
+.course-video-dialog-header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px 8px 6px 16px}
+.course-video-dialog-header h2{min-width:0;font-size:1rem;line-height:1.4;letter-spacing:0;overflow-wrap:anywhere}
+.course-video-close{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:4px;background:transparent;color:var(--ink);font-size:1.2rem;cursor:pointer}
+.course-video-close:hover{background:var(--line-soft)}
+.course-video-close:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.course-video-player{position:relative;aspect-ratio:16/9;background:#171717}
+.course-video-player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 @media(max-width:640px){
   .course-groups{grid-template-columns:1fr;gap:28px}
 }
