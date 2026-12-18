@@ -80,13 +80,18 @@ function stopCourseVideo() {
 }
 
 courseShowcase?.addEventListener('click', event => {
-    const preview = event.target.closest('.course-video-preview');
-    if (!preview || window.location.protocol === 'file:' || event.defaultPrevented ||
+    const link = event.target.closest('.course-video-preview, .course-video-launch');
+    if (!link || window.location.protocol === 'file:' || event.defaultPrevented ||
         event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
-    const id = new URL(preview.href).searchParams.get('v');
+    const preview = link.closest('.course-project').querySelector('.course-video-preview');
+    const id = new URL(link.href).searchParams.get('v');
     if (!/^[a-zA-Z0-9_-]{11}$/.test(id)) return;
 
     event.preventDefault();
+    if (activeCourseVideo?.preview === preview) {
+        activeCourseVideo.frame.focus();
+        return;
+    }
     stopCourseVideo();
     const frame = document.createElement('iframe');
     frame.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;

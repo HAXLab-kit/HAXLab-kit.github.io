@@ -255,7 +255,7 @@
             'Back to Courses': '강의 목록으로 돌아가기',
             'Student Projects': '학생 결과물',
             'Student Project Highlights': '학생 프로젝트 하이라이트',
-            'Watch on YouTube': 'YouTube에서 보기',
+            'Find the Latecomer!': '지각쟁이를 찾아라!',
             'Mining to the Supermarket': '땅 파서 슈퍼마켓까지 가는 게임',
             'Digital Hall VR': '디지털관 VR',
             'Hansel and Gretel: Three Nights': '헨젤과 그레텔: 세 번의 밤',

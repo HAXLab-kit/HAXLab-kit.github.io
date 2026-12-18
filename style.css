@@ -305,8 +305,9 @@ h1,h2,h3,h4{font-weight:600;letter-spacing:-0.01em;color:var(--ink)}
 .course-project-copy{min-width:0}
 .course-project-label h4{font-size:.95rem;letter-spacing:0;overflow-wrap:anywhere}
 .course-project-credit{margin:2px 0 0;color:var(--ink-soft);font-size:.78rem;line-height:1.5;overflow-wrap:anywhere}
-.course-video-youtube{display:grid;place-items:center;width:40px;height:40px;flex:0 0 40px;color:var(--ink-soft)}
-.course-video-youtube:hover,.course-video-youtube:focus-visible{color:var(--accent)}
+.course-video-launch-icon{display:grid;place-items:center;width:40px;height:40px;flex:0 0 40px;color:var(--ink-soft);font-size:.8rem}
+.course-video-launch:hover h4,.course-video-launch:hover .course-video-launch-icon,.course-video-launch:focus-visible .course-video-launch-icon{color:var(--accent)}
+.course-video-launch:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
 @media(max-width:640px){
   .course-groups{grid-template-columns:1fr;gap:28px}
 }
