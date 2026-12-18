@@ -307,8 +307,14 @@ h1,h2,h3,h4{font-weight:600;letter-spacing:-0.01em;color:var(--ink)}
 html:has(.course-video-dialog[open]){overflow:hidden}
 .course-video-dialog{width:min(1120px,calc(100% - 24px),max(240px,calc(177.78dvh - 160px)));max-height:calc(100dvh - 24px);margin:auto;padding:0;border:0;border-radius:8px;background:#fff;color:var(--ink);overflow:auto}
 .course-video-dialog::backdrop{background:rgba(12,18,27,.78)}
-.course-video-dialog-header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px 8px 6px 16px}
-.course-video-dialog-header h2{min-width:0;font-size:1rem;line-height:1.4;letter-spacing:0;overflow-wrap:anywhere}
+.course-video-dialog-header{display:grid;grid-template-columns:minmax(0,1fr) auto auto;grid-template-areas:"title versions close";align-items:center;gap:8px;padding:6px 8px 6px 16px}
+.course-video-dialog-header h2{grid-area:title;min-width:0;font-size:1rem;line-height:1.4;letter-spacing:0;overflow-wrap:anywhere}
+.course-video-dialog-header form{grid-area:close}
+.course-video-versions{grid-area:versions;display:inline-flex;justify-self:start;max-width:100%;gap:2px;padding:2px;border:1px solid var(--line);border-radius:6px;background:var(--paper-alt)}
+.course-video-versions[hidden]{display:none}
+.course-video-versions button{min-height:40px;padding:4px 12px;border:0;border-radius:4px;background:transparent;color:var(--ink);font:inherit;font-size:.8rem;font-weight:600;cursor:pointer}
+.course-video-versions button[aria-pressed="true"]{background:var(--ink);color:#fff}
+.course-video-versions button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
 .course-video-close{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;border-radius:4px;background:transparent;color:var(--ink);font-size:1.2rem;cursor:pointer}
 .course-video-close:hover{background:var(--line-soft)}
 .course-video-close:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
@@ -317,6 +323,7 @@ html:has(.course-video-dialog[open]){overflow:hidden}
 @media(max-width:640px){
   .course-groups{gap:32px}
   .course-project-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}
+  .course-video-dialog-header:has(.course-video-versions:not([hidden])){grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"title close" "versions versions";padding-bottom:10px}
 }
 
 /* ===== Awards ===== */

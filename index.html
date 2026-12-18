@@ -54,7 +54,7 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
     />
-    <link rel="stylesheet" href="style.css?v=22" />
+    <link rel="stylesheet" href="style.css?v=23" />
   </head>
   <body>
     <!-- Navigation -->
@@ -2688,7 +2688,7 @@
                   </a>
                   <section id="course-capstone-2026-2" class="course-showcase" aria-label="Student Projects" tabindex="-1">
                     <div class="course-project-grid">
-                      <article class="course-project">
+                      <article class="course-project" data-full-video="4-4ROw93M4U">
                         <div class="course-video">
                           <a class="course-video-preview" href="https://www.youtube.com/watch?v=I4c21R54vRI"
                             aria-labelledby="course-project-illusia-highlight">
@@ -2716,7 +2716,7 @@
                   </a>
                   <section id="course-metaverse-2026-2" class="course-showcase" aria-label="Student Project Highlights" tabindex="-1">
                     <div class="course-project-grid">
-                      <article class="course-project">
+                      <article class="course-project" data-full-video="Shb5zOtYqDA">
                         <div class="course-video">
                           <a class="course-video-preview" href="https://www.youtube.com/watch?v=7gnigSOMr2c"
                             aria-labelledby="course-project-1">
@@ -2734,7 +2734,7 @@
                           <span class="course-video-launch-icon" aria-hidden="true"><i class="fas fa-play"></i></span>
                         </a>
                       </article>
-                      <article class="course-project">
+                      <article class="course-project" data-full-video="zooP7XX-zRg">
                         <div class="course-video">
                           <a class="course-video-preview" href="https://www.youtube.com/watch?v=L7sainP1CQA"
                             aria-labelledby="course-project-2">
@@ -2770,7 +2770,7 @@
                           <span class="course-video-launch-icon" aria-hidden="true"><i class="fas fa-play"></i></span>
                         </a>
                       </article>
-                      <article class="course-project">
+                      <article class="course-project" data-full-video="66ViYf9qEWQ">
                         <div class="course-video">
                           <a class="course-video-preview" href="https://www.youtube.com/watch?v=-Id7FvBO794"
                             aria-labelledby="course-project-4">
@@ -2788,7 +2788,7 @@
                           <span class="course-video-launch-icon" aria-hidden="true"><i class="fas fa-play"></i></span>
                         </a>
                       </article>
-                      <article class="course-project">
+                      <article class="course-project" data-full-video="N-_hK43tM24">
                         <div class="course-video">
                           <a class="course-video-preview" href="https://www.youtube.com/watch?v=hS0ktWBd8s0"
                             aria-labelledby="course-project-5">
@@ -2806,7 +2806,7 @@
                           <span class="course-video-launch-icon" aria-hidden="true"><i class="fas fa-play"></i></span>
                         </a>
                       </article>
-                      <article class="course-project">
+                      <article class="course-project" data-full-video="2Ic6OV1SjfM">
                         <div class="course-video">
                           <a class="course-video-preview" href="https://www.youtube.com/watch?v=Dit8uWwr08E"
                             aria-labelledby="course-project-6">
@@ -2824,7 +2824,7 @@
                           <span class="course-video-launch-icon" aria-hidden="true"><i class="fas fa-play"></i></span>
                         </a>
                       </article>
-                      <article class="course-project">
+                      <article class="course-project" data-full-video="NscwyTZDf-Q">
                         <div class="course-video">
                           <a class="course-video-preview" href="https://www.youtube.com/watch?v=1RFFwWqukRI"
                             aria-labelledby="course-project-7">
@@ -2842,7 +2842,7 @@
                           <span class="course-video-launch-icon" aria-hidden="true"><i class="fas fa-play"></i></span>
                         </a>
                       </article>
-                      <article class="course-project">
+                      <article class="course-project" data-full-video="zSNmFEI726A">
                         <div class="course-video">
                           <a class="course-video-preview" href="https://www.youtube.com/watch?v=KFGoMiljjWQ"
                             aria-labelledby="course-project-8">
@@ -2860,7 +2860,7 @@
                           <span class="course-video-launch-icon" aria-hidden="true"><i class="fas fa-play"></i></span>
                         </a>
                       </article>
-                      <article class="course-project">
+                      <article class="course-project" data-full-video="vXd-OGHTGJ8">
                         <div class="course-video">
                           <a class="course-video-preview" href="https://www.youtube.com/watch?v=x_I-rwoETrQ"
                             aria-labelledby="course-project-9">
@@ -2951,6 +2951,10 @@
     <dialog id="course-video-dialog" class="course-video-dialog" aria-labelledby="course-video-title">
       <div class="course-video-dialog-header">
         <h2 id="course-video-title"></h2>
+        <div class="course-video-versions" role="group" aria-label="Video version" hidden>
+          <button type="button" data-video-version="highlight" aria-pressed="true">Highlight</button>
+          <button type="button" data-video-version="full" aria-pressed="false">Full video</button>
+        </div>
         <form method="dialog">
           <button class="course-video-close" type="submit" aria-label="Close video" title="Close video" autofocus>
             <i class="fas fa-times" aria-hidden="true"></i>
@@ -3864,8 +3868,8 @@
       </div>
     </footer>
     <script src="https://cdn.jsdelivr.net/npm/animejs@3.2.2/lib/anime.min.js"></script>
-    <script src="script.js?v=35"></script>
-    <script src="i18n.js?v=41"></script>
+    <script src="script.js?v=36"></script>
+    <script src="i18n.js?v=42"></script>
     <!-- Cloudflare Web Analytics -->
     <script
       type="module"

@@ -9,6 +9,9 @@ const courses = document.getElementById('courses');
 const courseVideoDialog = document.getElementById('course-video-dialog');
 const courseVideoPlayer = courseVideoDialog?.querySelector('.course-video-player');
 const courseVideoTitle = document.getElementById('course-video-title');
+const courseVideoVersions = courseVideoDialog?.querySelector('.course-video-versions');
+const youtubeVideoId = /^[a-zA-Z0-9_-]{11}$/;
+let activeCourseVideos = null;
 
 // Mobile menu toggle
 navToggle.addEventListener('click', () => navMenu.classList.toggle('open'));
@@ -82,7 +85,10 @@ navLinks.forEach(link => {
 });
 
 courseVideoDialog?.addEventListener('close', () => {
-    if (!courseVideoDialog.open) courseVideoPlayer.replaceChildren();
+    if (!courseVideoDialog.open) {
+        courseVideoPlayer.replaceChildren();
+        activeCourseVideos = null;
+    }
 });
 
 courseVideoDialog?.addEventListener('click', event => {
@@ -97,20 +103,36 @@ courses?.addEventListener('click', event => {
     if (!link || !courseVideoDialog?.showModal || window.location.protocol === 'file:' || event.defaultPrevented ||
         event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     const id = new URL(link.href).searchParams.get('v');
-    if (!/^[a-zA-Z0-9_-]{11}$/.test(id)) return;
+    if (!youtubeVideoId.test(id)) return;
 
     event.preventDefault();
-    const title = document.getElementById(link.getAttribute('aria-labelledby')).textContent;
+    const fullId = link.closest('.course-project')?.dataset.fullVideo;
+    activeCourseVideos = { highlight: id, full: youtubeVideoId.test(fullId) ? fullId : null };
+    courseVideoTitle.textContent = document.getElementById(link.getAttribute('aria-labelledby')).textContent;
+    courseVideoVersions.hidden = !activeCourseVideos.full;
+    courseVideoDialog.showModal();
+    playCourseVersion('highlight');
+});
+
+courseVideoVersions?.addEventListener('click', event => {
+    const button = event.target.closest('[data-video-version]');
+    if (button && button.getAttribute('aria-pressed') !== 'true') playCourseVersion(button.dataset.videoVersion);
+});
+
+function playCourseVersion(version) {
+    const id = activeCourseVideos?.[version];
+    if (!id) return;
+    courseVideoVersions.querySelectorAll('[data-video-version]').forEach(button => {
+        button.setAttribute('aria-pressed', String(button.dataset.videoVersion === version));
+    });
     const frame = document.createElement('iframe');
     frame.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0`;
-    frame.title = title;
+    frame.title = courseVideoTitle.textContent;
     frame.allow = 'autoplay; encrypted-media; picture-in-picture';
     frame.allowFullscreen = true;
     frame.referrerPolicy = 'strict-origin-when-cross-origin';
-    courseVideoTitle.textContent = title;
-    courseVideoDialog.showModal();
     courseVideoPlayer.replaceChildren(frame);
-});
+}
 
 // Load correct section on page load from URL hash
 function initRoute() {
