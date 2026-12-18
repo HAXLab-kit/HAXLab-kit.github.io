@@ -287,11 +287,9 @@ h1,h2,h3,h4{font-weight:600;letter-spacing:-0.01em;color:var(--ink)}
 .course-showcase-link{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;color:var(--ink)}
 .course-showcase-link:hover,.course-showcase-link:focus-visible{color:var(--accent)}
 .course-showcase-action{display:inline-flex;align-items:center;gap:8px;color:var(--accent);font-size:.8rem;font-weight:600}
-.course-back-link{margin-bottom:28px}
-.course-showcase-term{margin:0 0 8px;color:var(--ink-soft);font-size:.85rem;font-weight:600}
-.course-showcase-title{margin-bottom:26px;letter-spacing:0}
-.course-showcase-title::before{display:none}
-.course-showcase-heading{margin:0 0 16px;font-size:1.05rem;letter-spacing:0}
+.course-showcase{margin-top:42px;padding-top:26px;border-top:1px solid var(--line);scroll-margin-top:calc(var(--nav-h) + 12px)}
+.course-showcase-heading{margin:0 0 4px;font-size:1.32rem;letter-spacing:0}
+.course-showcase-term{margin:0 0 20px;color:var(--ink-soft);font-size:.85rem;font-weight:600}
 .course-project-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:26px 20px}
 .course-project{min-width:0;border:1px solid var(--line);border-radius:6px;background:var(--paper,#fff);overflow:hidden}
 .course-video{position:relative;aspect-ratio:16/9;background:#171717}

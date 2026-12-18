@@ -15,7 +15,9 @@ navToggle.addEventListener('click', () => navMenu.classList.toggle('open'));
 
 // Hash-based routing - enables browser back/forward
 function showSection(id, pushState) {
-    if (id !== courseShowcase?.id && courseVideoDialog?.open) courseVideoDialog.close();
+    if (courseVideoDialog?.open) courseVideoDialog.close();
+    const showProjects = id === courseShowcase?.id;
+    const pageId = showProjects ? 'courses' : id;
 
     if (id === 'home') {
         homeParts.forEach(s => s.style.display = '');
@@ -23,18 +25,22 @@ function showSection(id, pushState) {
     } else {
         homeParts.forEach(s => s.style.display = 'none');
         pageSections.forEach(s => s.style.display = 'none');
-        const target = document.getElementById(id);
+        const target = document.getElementById(pageId);
         if (target) target.style.display = '';
     }
 
     document.querySelectorAll('.nav-link').forEach(l => {
         const sec = l.dataset.section;
-        const parentSection = id === 'person-detail' ? 'people' : id === courseShowcase?.id ? 'courses' : '';
-        l.classList.toggle('active', sec === id || sec === parentSection);
+        l.classList.toggle('active', sec === pageId || (pageId === 'person-detail' && sec === 'people'));
     });
 
     navMenu.classList.remove('open');
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    if (showProjects) {
+        courseShowcase.focus({ preventScroll: true });
+        courseShowcase.scrollIntoView();
+    } else {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
 
     // Update URL hash (pushState=false when handling popstate to avoid duplicate entries)
     if (pushState !== false) {

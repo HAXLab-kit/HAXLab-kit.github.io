@@ -252,7 +252,6 @@
             'Computer Graphics': '컴퓨터그래픽스',
             'Windows Programming': '윈도우즈프로그래밍',
             'Metaverse Immersive Technology': '메타버스실감기술',
-            'Back to Courses': '강의 목록으로 돌아가기',
             'Student Projects': '학생 결과물',
             'Student Project Highlights': '학생 프로젝트 하이라이트',
             'Close video': '영상 닫기',
