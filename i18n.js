@@ -254,7 +254,6 @@
             'Metaverse Immersive Technology': '메타버스실감기술',
             'Student Projects': '학생 결과물',
             'ILLUSIA Highlight': 'ILLUSIA 하이라이트',
-            'ILLUSIA Full Run (9F)': 'ILLUSIA 전체 플레이 (9F)',
             'Student Project Highlights': '학생 프로젝트 하이라이트',
             'Close video': '영상 닫기',
             'Find the Latecomer!': '지각쟁이를 찾아라!',
