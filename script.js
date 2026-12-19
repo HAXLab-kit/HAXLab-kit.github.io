@@ -301,6 +301,7 @@ const personData = {
                 'IEEE International Symposium on Mixed and Augmented Reality (IEEE ISMAR)',
                 'IEEE Asia-Pacific Workshop on Mixed and Augmented Reality (IEEE APMAR)',
                 'Springer Nature, Virtual Reality',
+                'Springer Nature, Journal on Multimodal User Interfaces',
                 'Springer Nature, Scientific Reports',
                 'Springer Nature, Universal Access in the Information Society',
                 'ACM Conference on Human Factors in Computing Systems (ACM CHI)',
